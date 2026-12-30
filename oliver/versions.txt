@@ -1,2 +1,2 @@
-stm32,01000901,rtk-puck-stm32-v1.0.9.1-bb2a9b8cc8d73a75ae6e4cba9144bd2d-6cec0ae4.bin
-esp32,01000903,rtk-puck-esp32-v1.0.9.3-03c9149e800ebcd5ee906770e3903913-6cec0ae4.bin
+stm32,01000902,rtk-puck-stm32-v1.0.9.2-4f344d8e5398c22a8f4fbc9966bdb48b-8dcac062.bin
+esp32,01000902,rtk-puck-esp32-v1.0.9.2-d17ebb8028bdcb9ad5ac9a669df7ecd7-8dcac062.bin
